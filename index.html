@@ -1,0 +1,1316 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>好品优品精品_好品优品精品视频官网_品质好物精品内容社区</title>
+<meta name="description" content="好品优品精品官方网站，专注品质好物与精品内容的视频品牌平台，汇聚创作者与企业，共建值得信赖的内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e3a34'/%3E%3Cpath d='M20 42 L32 16 L44 42 Z' fill='%23e0b84c'/%3E%3Ccircle cx='32' cy='46' r='5' fill='%23f5efe2'/%3E%3C/svg%3E">
+<style>
+:root{
+  --green:#1e3a34;
+  --green-2:#2c5249;
+  --earth:#8a6a4f;
+  --earth-2:#b08d6a;
+  --gold:#d9ab4a;
+  --gold-soft:#f0dca8;
+  --paper:#f6f2e9;
+  --paper-2:#efe9dc;
+  --ink:#20302b;
+  --ink-soft:#5a6a63;
+  --line:#d9d2c2;
+  --white:#fffdf8;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(30,58,52,.10);
+  --head-h:132px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0 0 1em}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul,ol{margin:0;padding:0;list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ============ 吸顶头部 ============ */
+.sticky-wrap{position:sticky;top:0;z-index:90}
+.notice-bar{
+  background:linear-gradient(90deg,var(--green) 0%,var(--green-2) 60%,#356356 100%);
+  color:#f2ecdd;font-size:13.5px;
+}
+.notice-inner{
+  display:flex;align-items:center;gap:12px;
+  padding:9px 0;overflow:hidden;
+}
+.notice-tag{
+  flex:0 0 auto;background:var(--gold);color:#2a2010;font-weight:700;
+  font-size:11.5px;letter-spacing:.06em;padding:2px 9px;border-radius:999px;
+}
+.notice-track{display:flex;gap:34px;overflow:hidden;white-space:nowrap;flex:1}
+.notice-track span{opacity:.94}
+.notice-track b{color:var(--gold-soft);font-weight:600}
+.site-header{
+  background:rgba(246,242,233,.96);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand-mark{
+  width:42px;height:42px;border-radius:12px;background:var(--green);
+  display:grid;place-items:center;flex:0 0 auto;
+}
+.brand-mark svg{width:24px;height:24px}
+.brand-text strong{display:block;font-size:18px;letter-spacing:.04em;color:var(--green)}
+.brand-text small{display:block;font-size:11px;color:var(--ink-soft);letter-spacing:.22em}
+.main-nav{display:flex;gap:4px;flex:1;justify-content:center;flex-wrap:wrap}
+.main-nav a{
+  font-size:14.5px;padding:8px 13px;border-radius:999px;color:var(--ink-soft);
+  transition:.2s;white-space:nowrap;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--paper-2);color:var(--green)}
+.header-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{
+  display:flex;align-items:center;gap:6px;background:var(--white);
+  border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;
+  transition:.2s;width:230px;
+}
+.search-box:focus-within{border-color:var(--green-2);box-shadow:0 0 0 3px rgba(44,82,73,.12)}
+.search-box input{border:none;outline:none;background:transparent;font-size:14px;width:100%;color:var(--ink)}
+.search-box button{
+  background:var(--green);color:#f4efdf;border-radius:999px;padding:5px 13px;font-size:13px;
+  transition:.2s;
+}
+.search-box button:hover{background:var(--green-2)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  border-radius:999px;font-size:14.5px;font-weight:600;padding:10px 22px;
+  transition:.22s;border:1px solid transparent;
+}
+.btn-primary{background:var(--green);color:#f6f1e3}
+.btn-primary:hover{background:var(--green-2);transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:#2a2010}
+.btn-gold:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn-ghost{border-color:var(--green);color:var(--green);background:transparent}
+.btn-ghost:hover{background:rgba(30,58,52,.07)}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:var(--white);align-items:center;justify-content:center}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--green);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--green)}
+.nav-toggle span::before{top:-6px}.nav-toggle span::after{top:6px}
+.search-feedback{
+  display:none;font-size:13px;background:var(--gold-soft);color:#5a4412;
+  border-radius:8px;padding:8px 14px;margin-bottom:0;border-left:4px solid var(--gold);
+}
+.search-feedback.on{display:block}
+
+/* ============ 首屏 ============ */
+.hero{padding:52px 0 64px;background:linear-gradient(180deg,var(--paper) 0%,#f1ebdd 100%);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:52px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.18em;
+  color:var(--earth);font-weight:700;text-transform:uppercase;margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--earth-2)}
+.hero h1{font-size:clamp(34px,4.4vw,56px);letter-spacing:.02em;color:var(--green);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--earth);position:relative}
+.hero-lead{font-size:16.5px;color:var(--ink-soft);max-width:34em;margin-bottom:16px}
+.hero-intro{font-size:14.5px;color:var(--ink-soft);border-left:3px solid var(--gold);padding-left:16px;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;box-shadow:0 4px 14px rgba(30,58,52,.05)}
+.stat b{display:block;font-size:26px;color:var(--green);letter-spacing:.01em}
+.stat span{font-size:12.5px;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(30,58,52,.22);border:6px solid var(--white)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-18px;bottom:26px;background:var(--white);border-radius:14px;
+  padding:14px 18px;box-shadow:var(--shadow);border:1px solid var(--line);display:flex;gap:12px;align-items:center;
+  max-width:260px;
+}
+.hero-badge .dot{width:38px;height:38px;border-radius:50%;background:var(--gold-soft);display:grid;place-items:center;color:var(--earth);font-weight:800;flex:0 0 auto}
+.hero-badge p{margin:0;font-size:12.5px;color:var(--ink-soft);line-height:1.5}
+.hero-badge strong{display:block;color:var(--green);font-size:14px}
+
+/* ============ 通用 section ============ */
+section{padding:64px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(24px,2.6vw,32px);color:var(--green);letter-spacing:.01em}
+.sec-head p{margin:8px 0 0;color:var(--ink-soft);font-size:14.5px;max-width:52em}
+.sec-kicker{font-size:12.5px;letter-spacing:.2em;color:var(--earth-2);font-weight:700;margin-bottom:8px}
+.alt-bg{background:var(--paper-2)}
+.tag{
+  display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:999px;
+  background:rgba(30,58,52,.08);color:var(--green-2);margin:0 4px 4px 0;
+}
+.tag.gold{background:rgba(217,171,74,.24);color:#7a5512}
+.tag.earth{background:rgba(138,106,79,.14);color:var(--earth)}
+
+/* ============ 焦点专题 ============ */
+.feature-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px;align-items:stretch}
+.feature-main{
+  background:var(--white);border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+}
+.feature-main figure{margin:0;position:relative}
+.feature-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.play-pill{
+  position:absolute;left:18px;bottom:18px;background:rgba(30,58,52,.9);color:#f4efdf;
+  font-size:12.5px;padding:6px 14px;border-radius:999px;display:flex;align-items:center;gap:7px;
+}
+.play-pill::before{content:"";width:0;height:0;border-left:9px solid var(--gold);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.feature-body{padding:24px 26px 26px}
+.feature-body h3{font-size:22px;color:var(--green);margin-bottom:10px}
+.feature-body p{color:var(--ink-soft);font-size:14.5px}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-soft);margin:14px 0}
+.meta-row span{display:inline-flex;align-items:center;gap:5px}
+.feature-list{display:flex;flex-direction:column;gap:14px}
+.mini-card{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+  display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;
+  transition:.22s;
+}
+.mini-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--earth-2)}
+.mini-thumb{width:52px;height:52px;border-radius:12px;overflow:hidden;flex:0 0 auto}
+.mini-thumb img{width:100%;height:100%;object-fit:cover}
+.mini-card h4{font-size:15px;color:var(--ink);margin-bottom:3px}
+.mini-card p{margin:0;font-size:12.5px;color:var(--ink-soft);line-height:1.55}
+.mini-idx{font-size:22px;font-weight:800;color:var(--gold-soft);font-family:Georgia,serif}
+
+/* ============ 视频列表 ============ */
+.video-list{display:flex;flex-direction:column;gap:16px}
+.video-row{
+  background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px 22px;
+  display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:20px;align-items:center;
+  transition:.22s;
+}
+.video-row:hover{border-color:var(--green-2);box-shadow:var(--shadow)}
+.video-row figure{margin:0;border-radius:12px;overflow:hidden}
+.video-row img{width:96px;aspect-ratio:16/10;object-fit:cover}
+.video-row h4{font-size:16.5px;margin-bottom:6px;color:var(--green)}
+.video-row h4 a:hover{color:var(--earth)}
+.video-row p{font-size:13.5px;color:var(--ink-soft);margin-bottom:8px}
+.video-stats{display:flex;gap:14px;font-size:12px;color:var(--ink-soft);flex-wrap:wrap}
+.video-actions{display:flex;flex-direction:column;gap:8px;align-items:stretch;min-width:96px}
+.act-btn{
+  border:1px solid var(--line);border-radius:999px;font-size:12.5px;padding:6px 12px;
+  background:var(--white);transition:.18s;white-space:nowrap;color:var(--ink-soft);
+}
+.act-btn:hover{border-color:var(--green-2);color:var(--green)}
+.act-btn.liked{background:var(--green);color:#f6f1e3;border-color:var(--green)}
+.act-btn.saved{background:var(--gold-soft);color:#6d4c10;border-color:var(--gold)}
+
+/* ============ 关键词解析 ============ */
+.analysis-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.analysis-copy h3{font-size:19px;color:var(--green);margin:26px 0 10px}
+.analysis-copy h3:first-child{margin-top:0}
+.analysis-copy p{font-size:14.8px;color:var(--ink-soft)}
+.pull-quote{
+  border-left:4px solid var(--gold);background:var(--white);border-radius:0 14px 14px 0;
+  padding:20px 24px;font-size:15px;color:var(--green);margin:26px 0;
+}
+.pull-quote b{color:var(--earth)}
+.analysis-side{display:flex;flex-direction:column;gap:18px}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px}
+.panel h4{font-size:15.5px;color:var(--green);margin-bottom:12px}
+.def-list li{padding:10px 0;border-bottom:1px dashed var(--line);font-size:13.8px;color:var(--ink-soft);display:flex;gap:10px}
+.def-list li:last-child{border-bottom:none}
+.def-list b{color:var(--green);flex:0 0 auto;font-weight:700}
+.analysis-side img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ============ 专题企划 ============ */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.topic-card{
+  background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px;
+  display:flex;flex-direction:column;transition:.22s;
+}
+.topic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.topic-status{font-size:11.5px;letter-spacing:.1em;color:var(--earth);font-weight:700;margin-bottom:10px}
+.topic-status.live{color:#2f7a52}
+.topic-card h3{font-size:18px;color:var(--green);margin-bottom:8px}
+.topic-card > p{font-size:13.5px;color:var(--ink-soft);margin-bottom:14px}
+.topic-items{display:flex;flex-direction:column;gap:8px;margin-top:auto;border-top:1px dashed var(--line);padding-top:14px}
+.topic-items li{font-size:13px;color:var(--ink-soft);display:flex;gap:8px;align-items:flex-start}
+.topic-items li::before{content:"›";color:var(--gold);font-weight:800;font-size:15px;line-height:1.1}
+
+/* ============ 作者矩阵 ============ */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px}
+.author-card{
+  background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;
+  transition:.22s;display:flex;flex-direction:column;
+}
+.author-card:hover{border-color:var(--green-2);box-shadow:var(--shadow)}
+.author-top{display:flex;gap:13px;align-items:center;margin-bottom:12px}
+.avatar{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;flex:0 0 auto;font-size:17px}
+.author-top strong{display:block;font-size:15.5px;color:var(--green)}
+.author-top small{display:block;font-size:12px;color:var(--ink-soft)}
+.author-card p{font-size:13px;color:var(--ink-soft);margin-bottom:12px}
+.author-nums{display:flex;gap:16px;font-size:12px;color:var(--ink-soft);margin-bottom:12px}
+.author-nums b{color:var(--earth);font-size:13px}
+.author-link{font-size:12.5px;color:var(--green-2);font-weight:600;margin-top:auto;display:inline-flex;gap:5px;align-items:center}
+.author-link:hover{color:var(--earth)}
+
+/* ============ 榜单 ============ */
+.rank-wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:26px}
+.rank-list{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:10px 22px}
+.rank-item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:13px 0;border-bottom:1px dashed var(--line)}
+.rank-item:last-child{border-bottom:none}
+.rank-no{font-family:Georgia,serif;font-size:19px;font-weight:800;color:var(--earth-2);width:26px}
+.rank-item:nth-child(1) .rank-no{color:var(--gold)}
+.rank-item h4{font-size:14.5px;margin-bottom:2px;color:var(--ink)}
+.rank-item p{margin:0;font-size:12px;color:var(--ink-soft)}
+.heat{font-size:12px;color:var(--earth);font-weight:700;white-space:nowrap}
+.rank-side{display:flex;flex-direction:column;gap:18px}
+.rank-side img{border-radius:14px;aspect-ratio:5/4;object-fit:cover;width:100%}
+
+/* ============ 评价 ============ */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.comment-card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px}
+.comment-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.avatar-sm{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;color:#fff;flex:0 0 auto}
+.comment-head strong{font-size:13.5px;color:var(--ink)}
+.comment-head small{display:block;font-size:11.5px;color:var(--ink-soft)}
+.comment-card p{font-size:13.5px;color:var(--ink-soft);margin:0}
+.stars{color:var(--gold);letter-spacing:2px;font-size:12px;margin-bottom:6px}
+.quote-card{
+  background:var(--green);color:#eee6d2;border-radius:18px;padding:26px;border:none;
+}
+.quote-card p{color:#e4dcc6;font-size:14.5px;font-style:italic;margin-bottom:14px}
+.quote-card cite{font-style:normal;font-size:12.5px;color:var(--gold-soft)}
+
+/* ============ 动态 / FAQ / 合作 ============ */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.news-list li{display:flex;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.news-list li:last-child{border-bottom:none}
+.news-date{flex:0 0 auto;font-size:12px;color:var(--earth);font-weight:700;font-family:Georgia,serif}
+.news-list h4{font-size:14.5px;margin-bottom:3px;color:var(--ink)}
+.news-list p{margin:0;font-size:12.8px;color:var(--ink-soft)}
+details{border:1px solid var(--line);border-radius:12px;background:var(--white);padding:0;margin-bottom:10px;overflow:hidden}
+details summary{
+  list-style:none;cursor:pointer;padding:14px 18px;font-size:14px;font-weight:600;color:var(--green);
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--earth);font-size:18px;font-weight:700}
+details[open] summary::after{content:"–"}
+details .faq-body{padding:0 18px 16px;font-size:13.5px;color:var(--ink-soft)}
+.partner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px}
+.partner{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px 14px;
+  text-align:center;font-size:13.5px;color:var(--green-2);font-weight:600;transition:.2s;
+}
+.partner:hover{border-color:var(--earth-2);background:#fbf7ee;transform:translateY(-2px)}
+.partner small{display:block;font-size:11.5px;color:var(--ink-soft);font-weight:400;margin-top:3px}
+
+/* ============ 投稿 / 页脚 ============ */
+.cta-band{
+  background:linear-gradient(120deg,var(--green) 0%,#2f5a4f 55%,#3d6b5c 100%);
+  color:#f2ecdd;border-radius:22px;padding:44px 42px;display:grid;
+  grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;margin:0 auto;
+}
+.cta-band h2{font-size:clamp(22px,2.4vw,30px);margin-bottom:10px}
+.cta-band p{color:#d8d0b8;font-size:14.5px;margin-bottom:0;max-width:46em}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+.site-footer{background:#172a25;color:#c9c3b1;padding:56px 0 26px;margin-top:64px;font-size:13.5px}
+.footer-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:34px;margin-bottom:38px}
+.footer-brand strong{display:block;font-size:17px;color:#f2ecdd;margin-bottom:8px}
+.footer-brand p{color:#9ba99f;font-size:13px;max-width:30em}
+.footer-col h4{font-size:13.5px;color:#f0e6cd;margin-bottom:12px;letter-spacing:.06em}
+.footer-col li{margin-bottom:8px;font-size:13px;color:#9ba99f}
+.footer-col a:hover{color:var(--gold-soft)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#8b9a90}
+.footer-bottom a:hover{color:var(--gold-soft)}
+
+/* ============ 弹窗 & 返回顶部 ============ */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,42,37,.55);z-index:200;display:none;
+  align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(3px);
+}
+.modal-mask.on{display:flex}
+.modal{
+  background:var(--paper);border-radius:18px;max-width:520px;width:100%;padding:28px;
+  box-shadow:0 30px 80px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:19px;color:var(--green);margin-bottom:12px}
+.modal p,.modal li{font-size:13.8px;color:var(--ink-soft)}
+.modal label{display:block;font-size:13px;font-weight:600;color:var(--green);margin:14px 0 6px}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;
+  font-size:14px;font-family:inherit;background:var(--white);color:var(--ink);outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--green-2)}
+.modal-foot{display:flex;gap:10px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--green);color:#f4efdf;padding:11px 22px;border-radius:999px;
+  font-size:13.5px;opacity:0;pointer-events:none;transition:.3s;z-index:300;
+  box-shadow:0 10px 30px rgba(0,0,0,.24);
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:24px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--green);color:#f4efdf;display:grid;place-items:center;z-index:80;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;font-size:17px;
+}
+.back-top.on{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--earth)}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-grid,.feature-grid,.analysis-grid,.rank-wrap{grid-template-columns:minmax(0,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .main-nav{display:none}
+  .main-nav.open{
+    display:flex;position:absolute;left:0;right:0;top:100%;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    padding:12px 6vw 18px;flex-direction:column;align-items:flex-start;gap:2px;
+    box-shadow:0 18px 30px rgba(30,58,52,.12);
+  }
+  .header-inner{position:relative}
+  .nav-toggle{display:inline-flex}
+  .search-box{width:170px}
+  .hero-badge{left:8px;bottom:12px}
+  .cta-band{grid-template-columns:minmax(0,1fr);padding:32px 26px}
+}
+@media (max-width:720px){
+  :root{--head-h:150px}
+  .header-inner{flex-wrap:wrap;gap:12px;padding:12px 0}
+  .search-box{width:100%;order:4;flex:1 1 100%}
+  .header-tools{flex:1;justify-content:flex-end}
+  .video-row{grid-template-columns:minmax(0,1fr);gap:14px}
+  .video-row img{width:100%;aspect-ratio:16/9}
+  .video-actions{flex-direction:row;flex-wrap:wrap}
+  .hero-stats{grid-template-columns:minmax(0,1fr)}
+  .footer-grid{grid-template-columns:minmax(0,1fr)}
+  .notice-inner{font-size:12px}
+  .back-top{right:14px;bottom:16px}
+  section{padding:46px 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="notice-bar">
+    <div class="container notice-inner">
+      <span class="notice-tag">NEW</span>
+      <div class="notice-track">
+        <span><b>11月26日</b> 「好品溯源计划·第2季」正式上线，12位创作者走进工厂与田间</span>
+        <span><b>11月24日</b> 精品测评栏目新增“家居耐用性实测”专题，共 6 期更新</span>
+        <span><b>11月20日</b> 年度创作者招募开启报名，投稿通道持续开放至12月31日</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="好品优品精品官方网站首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 17 L12 5 L19 17 Z" fill="#d9ab4a"/><circle cx="12" cy="18.6" r="2.1" fill="#f6f2e9"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>好品优品精品</strong>
+          <small>HAOPIN · 视频官网</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#feature">焦点</a>
+        <a href="#videos">视频</a>
+        <a href="#analysis">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#rank">榜单</a>
+        <a href="#comments">口碑</a>
+        <a href="#faq">帮助</a>
+      </nav>
+
+      <div class="header-tools">
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索好品视频、创作者、专题" aria-label="搜索好品优品精品内容">
+          <button type="submit">搜索</button>
+        </form>
+        <button class="btn btn-gold" id="submitOpen">投稿</button>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<p class="search-feedback container" id="searchFeedback" role="status" aria-live="polite"></p>
+
+<main id="top">
+
+  <!-- ===== S2 品牌首屏 ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">好品优品精品 · 官方网站</div>
+        <h1>好品优品精品，让每一件<em>好物</em>都有影像档案</h1>
+        <p class="hero-lead">
+          好品优品精品是一个以“品质好物”为核心的视频内容品牌平台。我们以原创、高清、正版为底线，把产品的来路、工艺与真实使用场景拍成可反复观看的内容，让选择变得有据可依。
+        </p>
+        <p class="hero-intro">
+          作为深耕品质消费领域的视频企业，好品优品精品官网持续为创作者与企业搭建值得信赖的内容生态：专业测评、溯源拍摄、创作者访谈与社区共创，共同构成我们对“好品”的长期理解。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">观看精品内容</a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          <a class="btn btn-ghost" href="#topics">参与专题企划</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>2,860+</b><span>原创视频作品累计发布</span></div>
+          <div class="stat"><b>186位</b><span>签约与社区创作者</span></div>
+          <div class="stat"><b>4,200万</b><span>全平台累计播放次数</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="hero-figure">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect width='800' height='600' fill='%231e3a34'/%3E%3Crect x='60' y='90' width='400' height='300' rx='22' fill='%23f6f2e9'/%3E%3Crect x='92' y='130' width='336' height='200' rx='12' fill='%23d9ab4a'/%3E%3Ccircle cx='260' cy='230' r='46' fill='%23f6f2e9' opacity='.85'/%3E%3Cpath d='M248 208 L282 230 L248 252 Z' fill='%231e3a34'/%3E%3Crect x='92' y='350' width='180' height='16' rx='8' fill='%23c9c0a8'/%3E%3Crect x='92' y='378' width='120' height='12' rx='6' fill='%23c9c0a8' opacity='.7'/%3E%3Crect x='510' y='150' width='230' height='120' rx='16' fill='%233d6b5c'/%3E%3Crect x='536' y='180' width='130' height='12' rx='6' fill='%23f0dca8' opacity='.9'/%3E%3Crect x='536' y='204' width='96' height='10' rx='5' fill='%23f0dca8' opacity='.55'/%3E%3Crect x='510' y='300' width='230' height='120' rx='16' fill='%238a6a4f'/%3E%3Crect x='536' y='330' width='150' height='12' rx='6' fill='%23f6f2e9' opacity='.85'/%3E%3Crect x='536' y='354' width='110' height='10' rx='5' fill='%23f6f2e9' opacity='.5'/%3E%3Crect x='60' y='430' width='680' height='90' rx='18' fill='%232c5249'/%3E%3Crect x='90' y='462' width='120' height='14' rx='7' fill='%23d9ab4a'/%3E%3Crect x='232' y='462' width='180' height='14' rx='7' fill='%23f0dca8' opacity='.7'/%3E%3Crect x='434' y='462' width='140' height='14' rx='7' fill='%23f0dca8' opacity='.4'/%3E%3C/svg%3E" alt="好品优品精品官网首屏主视觉：播放界面的好物测评视频与企业内容版块" width="800" height="600">
+        </figure>
+        <div class="hero-badge">
+          <span class="dot">源</span>
+          <p><strong>好品溯源计划 第2季</strong>工厂车间与产地田间一路拍到成品</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S3 焦点内容 + 视频流 ===== -->
+  <section id="feature">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">FOCUS · 焦点内容</div>
+          <h2>本周焦点：把“好品优品精品”拍成可以验证的细节</h2>
+          <p>不靠口播堆砌形容词。每一条焦点内容都从材料、工艺、耐用度与使用成本四个维度展开，让品质好物的判断标准被清楚地说出来。</p>
+        </div>
+        <a class="btn btn-ghost" href="#videos">查看全部精品内容</a>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-main">
+          <figure>
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23efe9dc'/%3E%3Crect x='40' y='40' width='330' height='370' rx='20' fill='%231e3a34'/%3E%3Ccircle cx='205' cy='170' r='70' fill='%23d9ab4a'/%3E%3Cpath d='M185 135 L240 170 L185 205 Z' fill='%231e3a34'/%3E%3Crect x='80' y='290' width='250' height='16' rx='8' fill='%23f0dca8'/%3E%3Crect x='80' y='322' width='180' height='12' rx='6' fill='%23f0dca8' opacity='.6'/%3E%3Crect x='400' y='40' width='360' height='170' rx='18' fill='%238a6a4f'/%3E%3Crect x='428' y='76' width='200' height='14' rx='7' fill='%23f6f2e9'/%3E%3Crect x='428' y='104' width='140' height='11' rx='5' fill='%23f6f2e9' opacity='.55'/%3E%3Crect x='400' y='238' width='360' height='172' rx='18' fill='%232c5249'/%3E%3Crect x='428' y='274' width='230' height='14' rx='7' fill='%23f0dca8'/%3E%3Crect x='428' y='302' width='160' height='11' rx='5' fill='%23f0dca8' opacity='.55'/%3E%3Ccircle cx='700' cy='340' r='36' fill='%23d9ab4a' opacity='.7'/%3E%3C/svg%3E" alt="焦点视频《同一张椅子的一百天》封面，展示测评画面与企业标识" width="800" height="450">
+            <span class="play-pill">11:24 · 高清</span>
+          </figure>
+          <div class="feature-body">
+            <div>
+              <span class="tag gold">深度测评</span><span class="tag">好品溯源</span><span class="tag earth">原创</span>
+            </div>
+            <h3>同一张椅子的一百天：一把实木椅的耐用性追踪</h3>
+            <p>我们跟着一把实木餐椅过了整个夏天——从木材烘干到上漆、从家庭餐桌到连续 100 天的负重测试，用可回看的镜头记录它如何被“用旧”，也记录好品优品精品所坚持的精品标准究竟落在哪些细节上。</p>
+            <div class="meta-row">
+              <span>创作者 · 阿朴造物</span>
+              <span>播放 128.6万</span>
+              <span>点赞 3.2万</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="feature-list">
+          <article class="mini-card">
+            <span class="mini-thumb"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23d9ab4a'/%3E%3Ccircle cx='50' cy='42' r='20' fill='%231e3a34'/%3E%3Crect x='28' y='70' width='44' height='9' rx='4' fill='%231e3a34' opacity='.7'/%3E%3C/svg%3E" alt="焦点内容缩略图：陶瓷餐具的釉面细节特写" width="100" height="100"></span>
+            <div>
+              <h4>釉面之下：一批日用餐具的 12 道工序</h4>
+              <p>从泥料配比到第三次入窑，镜头停在最容易出问题的地方。</p>
+            </div>
+            <span class="mini-idx">01</span>
+          </article>
+
+          <article class="mini-card">
+            <span class="mini-thumb"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%232c5249'/%3E%3Cpath d='M20 72 L50 26 L80 72 Z' fill='%23f0dca8'/%3E%3Crect x='30' y='78' width='40' height='8' rx='4' fill='%23f6f2e9' opacity='.65'/%3E%3C/svg%3E" alt="焦点内容缩略图：户外装备在风场中的实测画面" width="100" height="100"></span>
+            <div>
+              <h4>风口三小时：轻量化外套的实测数据</h4>
+              <p>用温度、风速与体感三组记录，验证“好品”的真实边界。</p>
+            </div>
+            <span class="mini-idx">02</span>
+          </article>
+
+          <article class="mini-card">
+            <span class="mini-thumb"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%238a6a4f'/%3E%3Crect x='18' y='34' width='64' height='40' rx='8' fill='%23f6f2e9'/%3E%3Crect x='30' y='48' width='40' height='7' rx='3' fill='%238a6a4f'/%3E%3C/svg%3E" alt="焦点内容缩略图：厨房小家电操作面板近景" width="100" height="100"></span>
+            <div>
+              <h4>厨房里的三个月：小家电故障率回访</h4>
+              <p>跟踪 30 个家庭的真实使用记录，整理出可复用的选购清单。</p>
+            </div>
+            <span class="mini-idx">03</span>
+          </article>
+
+          <article class="mini-card">
+            <span class="mini-thumb"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231e3a34'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23d9ab4a' stroke-width='6'/%3E%3Crect x='44' y='30' width='12' height='40' rx='6' fill='%23f6f2e9'/%3E%3C/svg%3E" alt="焦点内容缩略图：织物耐磨测试仪器示意" width="100" height="100"></span>
+            <div>
+              <h4>耐磨一万转：床品面料的实验室一日</h4>
+              <p>把面料放进设备里反复摩擦，数字比形容词更诚实。</p>
+            </div>
+            <span class="mini-idx">04</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S3 视频流 ===== -->
+  <section class="alt-bg" id="videos">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">VIDEO · 精品视频流</div>
+          <h2>好品优品精品视频库：按用途而非按热度排列</h2>
+          <p>我们把内容按“能解决什么问题”组织：选材、耐用、场景、预算。每条都是原创高清正版内容，支持收藏与分享。</p>
+        </div>
+        <span class="tag earth">共 6 条 · 每周三更新</span>
+      </div>
+
+      <div class="video-list">
+        <article class="video-row">
+          <figure><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%23e4dcc8'/%3E%3Crect x='26' y='30' width='150' height='140' rx='10' fill='%231e3a34'/%3E%3Ccircle cx='101' cy='92' r='30' fill='%23d9ab4a'/%3E%3Crect x='196' y='34' width='100' height='58' rx='8' fill='%23b08d6a'/%3E%3Crect x='196' y='108' width='100' height='62' rx='8' fill='%232c5249'/%3E%3C/svg%3E" alt="视频封面：实木家具结构与榫卯连接示意" width="320" height="200"></figure>
+          <div>
+            <h4><a href="#videos">榫卯看得见：实木家具结构拆解的第一课</a></h4>
+            <p>把一张桌子拆到只剩结构，讲解 5 种常见连接方式与它们各自的失效场景，适合第一次购买实木家具的人。</p>
+            <div><span class="tag">实用技巧</span><span class="tag gold">深度测评</span></div>
+            <div class="video-stats"><span>阿朴造物</span><span>播放 86.4万</span><span>点赞 1.9万</span><span>收藏 2.3万</span></div>
+          </div>
+          <div class="video-actions">
+            <button class="act-btn" data-like>♡ 点赞 <b>1.9w</b></button>
+            <button class="act-btn" data-save>收藏</button>
+            <button class="act-btn" data-share>分享</button>
+          </div>
+        </article>
+
+        <article class="video-row">
+          <figure><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%232c5249'/%3E%3Cpath d='M0 150 Q80 92 160 132 T320 110 L320 200 L0 200 Z' fill='%231e3a34'/%3E%3Ccircle cx='238' cy='62' r='26' fill='%23f0dca8'/%3E%3Crect x='34' y='42' width='120' height='12' rx='6' fill='%23f0dca8' opacity='.8'/%3E%3Crect x='34' y='66' width='84' height='9' rx='4' fill='%23f0dca8' opacity='.45'/%3E%3C/svg%3E" alt="视频封面：日光下的棉麻织物纹理与晾晒场景" width="320" height="200"></figure>
+          <div>
+            <h4><a href="#videos">一块棉麻的四季：从纱线到床品的完整链路</a></h4>
+            <p>跟拍一条床品从纱线织造到成品缝制的全流程，同时解释克重、密度与手感之间的实际关系。</p>
+            <div><span class="tag">好品溯源</span><span class="tag earth">品牌故事</span></div>
+            <div class="video-stats"><span>棉线日记</span><span>播放 62.1万</span><span>点赞 1.4万</span><span>收藏 1.6万</span></div>
+          </div>
+          <div class="video-actions">
+            <button class="act-btn" data-like>♡ 点赞 <b>1.4w</b></button>
+            <button class="act-btn" data-save>收藏</button>
+            <button class="act-btn" data-share>分享</button>
+          </div>
+        </article>
+
+        <article class="video-row">
+          <figure><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%23f2ecdd'/%3E%3Crect x='20' y='120' width='280' height='60' rx='10' fill='%238a6a4f'/%3E%3Crect x='44' y='40' width='86' height='66' rx='8' fill='%231e3a34'/%3E%3Crect x='144' y='40' width='130' height='30' rx='8' fill='%23d9ab4a'/%3E%3Crect x='144' y='80' width='96' height='26' rx='8' fill='%23b08d6a'/%3E%3C/svg%3E" alt="视频封面：办公桌面收纳前后的对照画面" width="320" height="200"></figure>
+          <div>
+            <h4><a href="#videos">桌面三小时整理实验：收纳用品到底买几件</a></h4>
+            <p>用同一张办公桌做对照，实测 8 件热门收纳用品的真实利用率，最后只留下 3 件。</p>
+            <div><span class="tag gold">家居收纳</span><span class="tag">实用技巧</span></div>
+            <div class="video-stats"><span>阿柚日常</span><span>播放 49.8万</span><span>点赞 0.9万</span><span>收藏 1.1万</span></div>
+          </div>
+          <div class="video-actions">
+            <button class="act-btn" data-like>♡ 点赞 <b>0.9w</b></button>
+            <button class="act-btn" data-save>收藏</button>
+            <button class="act-btn" data-share>分享</button>
+          </div>
+        </article>
+
+        <article class="video-row">
+          <figure><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%231e3a34'/%3E%3Ccircle cx='160' cy='100' r='56' fill='none' stroke='%23d9ab4a' stroke-width='9'/%3E%3Cpath d='M160 62 L160 100 L190 118' stroke='%23f0dca8' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3Crect x='24' y='24' width='58' height='10' rx='5' fill='%23f0dca8' opacity='.6'/%3E%3C/svg%3E" alt="视频封面：便携小家电续航测试计时画面" width="320" height="200"></figure>
+          <div>
+            <h4><a href="#videos">续航实测：便携小家电在真实场景里能撑多久</a></h4>
+            <p>不用厂商标称数据，按通勤、露营、居家三种场景连续计时，给出可对照的续航区间。</p>
+            <div><span class="tag gold">深度测评</span><span class="tag">科技前沿</span></div>
+            <div class="video-stats"><span>电机与面包机</span><span>播放 71.5万</span><span>点赞 1.6万</span><span>收藏 1.3万</span></div>
+          </div>
+          <div class="video-actions">
+            <button class="act-btn" data-like>♡ 点赞 <b>1.6w</b></button>
+            <button class="act-btn" data-save>收藏</button>
+            <button class="act-btn" data-share>分享</button>
+          </div>
+        </article>
+
+        <article class="video-row">
+          <figure><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%23b08d6a'/%3E%3Crect x='30' y='46' width='120' height='108' rx='12' fill='%23f6f2e9'/%3E%3Ccircle cx='90' cy='100' r='26' fill='%238a6a4f'/%3E%3Crect x='176' y='46' width='114' height='48' rx='10' fill='%231e3a34'/%3E%3Crect x='176' y='106' width='114' height='48' rx='10' fill='%23f0dca8'/%3E%3C/svg%3E" alt="视频封面：手作陶器打磨时的工作台特写" width="320" height="200"></figure>
+          <div>
+            <h4><a href="#videos">手作陶器的一天：从练泥到出窑的九个动作</a></h4>
+            <p>记录一位手作创作者的真实工作节奏，也讲清楚手工制品与工业制品在品质判断上的差异。</p>
+            <div><span class="tag earth">手作DIY</span><span class="tag">创作幕后</span></div>
+            <div class="video-stats"><span>陶土与火</span><span>播放 38.2万</span><span>点赞 0.8万</span><span>收藏 0.7万</span></div>
+          </div>
+          <div class="video-actions">
+            <button class="act-btn" data-like>♡ 点赞 <b>0.8w</b></button>
+            <button class="act-btn" data-save>收藏</button>
+            <button class="act-btn" data-share>分享</button>
+          </div>
+        </article>
+
+        <article class="video-row">
+          <figure><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%23f2ecdd'/%3E%3Crect x='0' y='132' width='320' height='68' fill='%232c5249'/%3E%3Ccircle cx='74' cy='78' r='30' fill='%23d9ab4a'/%3E%3Crect x='126' y='52' width='160' height='14' rx='7' fill='%231e3a34' opacity='.8'/%3E%3Crect x='126' y='82' width='120' height='11' rx='5' fill='%231e3a34' opacity='.45'/%3E%3Crect x='126' y='106' width='150' height='11' rx='5' fill='%231e3a34' opacity='.3'/%3E%3C/svg%3E" alt="视频封面：创作者在访谈中讲述选品标准" width="320" height="200"></figure>
+          <div>
+            <h4><a href="#videos">访谈：我们为什么不推荐“最便宜的那一款”</a></h4>
+            <p>三位长期做品质内容创作的作者坐下来聊预算、寿命与售后，解释好品优品精品的推荐逻辑。</p>
+            <div><span class="tag earth">人物访谈</span><span class="tag gold">行业观察</span></div>
+            <div class="video-stats"><span>好品编辑部</span><span>播放 56.9万</span><span>点赞 1.2万</span><span>收藏 1.0万</span></div>
+          </div>
+          <div class="video-actions">
+            <button class="act-btn" data-like>♡ 点赞 <b>1.2w</b></button>
+            <button class="act-btn" data-save>收藏</button>
+            <button class="act-btn" data-share>分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S4 关键词解析 ===== -->
+  <section id="analysis">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">INSIGHT · 关键词解析</div>
+          <h2>“好品优品精品”，在好品优品精品的语境里指什么</h2>
+          <p>三个词看起来相近，实际指向三件不同的事：能不能用、值不值得复购、能不能被长期信任。这也是本平台内容评审的三条线。</p>
+        </div>
+      </div>
+
+      <div class="analysis-grid">
+        <div class="analysis-copy">
+          <h3>一、好品：先解决“能不能用”，再谈好不好看</h3>
+          <p>在好品优品精品的评审体系里，“好品”不是一个形容词，而是一组可验证的底线条件：材料标注是否真实、结构是否经得起日常使用、售后条款是否写明、批次之间是否稳定。我们拍摄的很多镜头并不好看——变形量测、磨损面放大、封边接缝的近景，但这些画面往往比精美的场景图更能说明问题。所以我们把大量内容预算放在“可回看的证据”上：同一件物品在三个月、半年、一年后的状态对照，同一品类不同价位段的横向比较，以及使用者在真实家庭里的操作习惯记录。好品优品精品希望观众看完一条内容之后，能自己形成一个判断句式：它在我的预算与使用频率下，能不能撑住三年。这个句式，比任何一句“质感很好”都更有价值，也更接近企业级内容平台应有的责任。</p>
+
+          <h3>二、优品：在同类之间比出差异，而不是比出高低</h3>
+          <p>“优品”的核心是相对优势。同样一把椅子，不同价位的差别往往不在“好与坏”，而在材料等级、连接方式、涂装工艺与售后年限的组合取舍。好品优品精品的测评方法论是：先把同一用途的产品放进同一组测试条件，再拆解它们的成本结构与适用人群。这样做的结果是，观众看到的不是简单排名，而是“什么情况下选 A，什么情况下选 B”。我们也会明确标注测试的局限：样本量、测试环境、使用时长，以及无法覆盖的极端情况。这种克制让内容更慢，但也更值得信赖。平台在选题会上常问三个问题：这条内容解决的是哪个具体决策？结论能否被复现？如果结论被推翻，我们是否愿意用同样的篇幅更正？能同时答上三条的选题，才进入拍摄排期。</p>
+
+          <h3>三、精品：把标准沉淀为可传承的内容资产</h3>
+          <p>精品不是“更贵”，而是“更经得起时间”。好品优品精品把精品内容定义为三类：第一类是方法类，讲清楚一套判断标准，例如如何看织物的密度与回弹、如何判断木材含水率是否稳定；第二类是过程类，完整呈现一件产品从原料到成品的链路，让抽象的品质有具体来路；第三类是人群类，记录不同生活方式的选择逻辑，比如小户型、租房、亲子家庭在预算有限的条件下如何取舍。三类内容共同构成内容生态：方法提供工具，过程提供信任，人群提供共鸣。我们要求每条精品内容至少具备其中一个完整维度，宁少不滥。正因如此，平台上的视频平均时长偏长，更新频率偏慢，但复看率与收藏率明显更高——这也是一家企业级视频官网愿意长期投入的原因。</p>
+
+          <div class="pull-quote">
+            <b>平台判断标准：</b>一条内容如果只能在“买之前”被看一次，它是导购；如果能在“用之后”被再看一次，它才是精品内容。好品优品精品选择后者。
+          </div>
+
+          <h3>四、从企业到社区：让标准被更多人使用</h3>
+          <p>好品优品精品并不希望标准只停留在编辑部。我们把测评模板、拍摄脚本框架与数据记录表开放给社区创作者，鼓励他们用同一套方法记录自己的好物。投稿内容经过基础核验后进入社区精选，优秀作者获得拍摄支持与联合企划机会。这样做的结果是内容供给更丰富，而标准更统一：观众在任何一条内容里，都能看到相似的结构——结论、依据、局限、适用人群。对品牌方而言，这个生态也提供了更诚实的沟通方式：不是在广告里承诺品质，而是在长视频里接受检验。我们相信，品质口碑不是一次传播的结果，而是持续运营、反复验证之后留下的公共记忆。这也是好品优品精品作为视频品牌官网，愿意把“慢”当作核心竞争力的原因。</p>
+        </div>
+
+        <aside class="analysis-side">
+          <div class="panel">
+            <h4>三个词的对应关系</h4>
+            <ul class="def-list">
+              <li><b>好品</b><span>底线验证：材料、结构、售后、批次稳定性</span></li>
+              <li><b>优品</b><span>同类比较：差异定位、成本结构、适用人群</span></li>
+              <li><b>精品</b><span>时间沉淀：方法、过程、人群三类内容资产</span></li>
+              <li><b>评审线</b><span>能否复现、是否标注局限、是否愿意更正</span></li>
+            </ul>
+          </div>
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Crect width='480' height='360' fill='%231e3a34'/%3E%3Crect x='40' y='48' width='400' height='60' rx='12' fill='%232c5249'/%3E%3Ccircle cx='76' cy='78' r='16' fill='%23d9ab4a'/%3E%3Crect x='108' y='68' width='180' height='10' rx='5' fill='%23f0dca8' opacity='.85'/%3E%3Crect x='108' y='86' width='120' height='8' rx='4' fill='%23f0dca8' opacity='.4'/%3E%3Crect x='40' y='132' width='190' height='180' rx='12' fill='%23f6f2e9'/%3E%3Crect x='64' y='160' width='142' height='10' rx='5' fill='%238a6a4f'/%3E%3Crect x='64' y='184' width='110' height='9' rx='4' fill='%238a6a4f' opacity='.5'/%3E%3Crect x='64' y='208' width='130' height='9' rx='4' fill='%238a6a4f' opacity='.35'/%3E%3Ccircle cx='135' cy='266' r='30' fill='%23d9ab4a'/%3E%3Crect x='250' y='132' width='190' height='86' rx='12' fill='%23b08d6a'/%3E%3Crect x='250' y='230' width='190' height='82' rx='12' fill='%233d6b5c'/%3E%3Crect x='274' y='158' width='130' height='10' rx='5' fill='%231e3a34' opacity='.8'/%3E%3Crect x='274' y='256' width='110' height='10' rx='5' fill='%23f0dca8' opacity='.8'/%3E%3C/svg%3E" alt="关键词解析示意图：好品、优品、精品三层评审结构" width="480" height="360">
+          <div class="panel">
+            <h4>内容评审的四道关</h4>
+            <ul class="def-list">
+              <li><b>选题关</b><span>是否指向一个具体、可复现的决策</span></li>
+              <li><b>证据关</b><span>数据与画面是否支撑结论</span></li>
+              <li><b>克制关</b><span>是否标注局限与不适用情况</span></li>
+              <li><b>复看关</b><span>使用一段时间后是否仍有参考价值</span></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S4 专题企划 ===== -->
+  <section class="alt-bg" id="topics">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">SERIES · 专题企划</div>
+          <h2>好品优品精品的三个长期企划：把品质内容做成连续剧</h2>
+          <p>每个企划持续 3 个月以上，由平台的品牌团队与社区创作者共同完成，更新状态公开可查。</p>
+        </div>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic-card">
+          <div class="topic-status live">● 更新中 · 第2季</div>
+          <h3>好品溯源计划</h3>
+          <p>走进工厂车间、原料产地与检测实验室，把一件好品的来路拍清楚。第二季聚焦家居与日用品，共 12 期。</p>
+          <ul class="topic-items">
+            <li>已更新：实木家具的烘干周期为什么不能省</li>
+            <li>已更新：陶瓷釉面三道检验的现场记录</li>
+            <li>待上线：织物色牢度测试的一整天</li>
+          </ul>
+        </article>
+
+        <article class="topic-card">
+          <div class="topic-status">◐ 策划中 · 招募作者</div>
+          <h3>一百天之后再打开</h3>
+          <p>让同一件物品在真实家庭中连续使用一百天，然后回到镜头前做状态复盘，对比购买时的承诺与实际损耗。</p>
+          <ul class="topic-items">
+            <li>进行中：床品与枕芯的百天使用记录</li>
+            <li>进行中：小家电清洁维护难度追踪</li>
+            <li>招募中：面向社区征集 20 个真实家庭</li>
+          </ul>
+        </article>
+
+        <article class="topic-card">
+          <div class="topic-status live">● 更新中 · 每周一期</div>
+          <h3>预算内的选择</h3>
+          <p>不谈“最强”，只谈在有限预算里如何取舍。每期设定一个真实场景与一个预算区间，给出可执行的组合方案。</p>
+          <ul class="topic-items">
+            <li>已更新：租房厨房的 800 元基础配置</li>
+            <li>已更新：小户型收纳的优先顺序清单</li>
+            <li>待上线：通勤族的耐穿外套组合</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S5 创作者矩阵 ===== -->
+  <section id="authors">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">CREATORS · 创作者矩阵</div>
+          <h2>支撑好品优品精品内容生态的六位创作者</h2>
+          <p>他们中有工业设计出身的结构控，也有长期记录家庭生活的日常拍摄者。平台为每位作者提供拍摄支持与内容核验协助。</p>
+        </div>
+        <a class="btn btn-ghost" href="#faq">成为创作者</a>
+      </div>
+
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:#1e3a34">朴</span>
+            <div><strong>阿朴造物</strong><small>家居结构 · 木作</small></div>
+          </div>
+          <p>前家具厂结构工程师，习惯把产品拆到只剩连接方式再开口评价。频道长期更新实木家具、五金件与耐久测试，主张“先看失效场景，再谈设计美感”，是好品优品精品平台家居类内容的主要作者之一。</p>
+          <div class="author-nums"><span>作品 <b>142</b></span><span>粉丝 <b>38.6万</b></span></div>
+          <a class="author-link" href="#authors" data-author="阿朴造物">查看作者档案 →</a>
+        </article>
+
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:#8a6a4f">棉</span>
+            <div><strong>棉线日记</strong><small>织物 · 床品</small></div>
+          </div>
+          <p>在纺织行业做了七年品质跟单，擅长用克重、密度、回弹三组数据解释手感差异。她的内容常从一块布的头尾开始拍，把织造、染整与缝制的误差讲得清楚，帮助观众理解价格背后的真实成本构成。</p>
+          <div class="author-nums"><span>作品 <b>96</b></span><span>粉丝 <b>26.4万</b></span></div>
+          <a class="author-link" href="#authors" data-author="棉线日记">查看作者档案 →</a>
+        </article>
+
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:#2c5249">柚</span>
+            <div><strong>阿柚日常</strong><small>收纳 · 小户型</small></div>
+          </div>
+          <p>住在 42 平方米的老房子里，用三年时间记录每一次收纳改造的得失。她坚持“先扔再买”，内容里经常出现失败的尝试与退货记录，也因此被认为是最不像导购的家居作者。好品优品精品收纳专题的常驻作者。</p>
+          <div class="author-nums"><span>作品 <b>118</b></span><span>粉丝 <b>31.2万</b></span></div>
+          <a class="author-link" href="#authors" data-author="阿柚日常">查看作者档案 →</a>
+        </article>
+
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:#b08d6a">陶</span>
+            <div><strong>陶土与火</strong><small>手作 · 器物</small></div>
+          </div>
+          <p>独立陶艺工作室主理人，烧窑九年。频道记录练泥、拉坯、施釉与出窑的全过程，也坦率展示开裂与变形的废品率。他关心的是手工制品如何被合理定价，以及使用者如何判断一件器物是否值得长期使用。</p>
+          <div class="author-nums"><span>作品 <b>74</b></span><span>粉丝 <b>18.9万</b></span></div>
+          <a class="author-link" href="#authors" data-author="陶土与火">查看作者档案 →</a>
+        </article>
+
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:#d9ab4a;color:#2a2010">电</span>
+            <div><strong>电机与面包机</strong><small>小家电 · 数据</small></div>
+          </div>
+          <p>电气工程背景，喜欢用功率计与温度探头说话。他的测评视频通常有一条清晰的时间轴，把标称参数与实测结果并排放置，并明确标注测试环境。好品优品精品平台上，小家电类内容的复看率由他带动明显提升。</p>
+          <div class="author-nums"><span>作品 <b>88</b></span><span>粉丝 <b>22.7万</b></span></div>
+          <a class="author-link" href="#authors" data-author="电机与面包机">查看作者档案 →</a>
+        </article>
+
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:#3d6b5c">编</span>
+            <div><strong>好品编辑部</strong><small>访谈 · 行业观察</small></div>
+          </div>
+          <p>平台官方内容团队，负责企划统筹、数据核验与行业访谈。编辑部不参与具体商品推荐结论，只负责方法框架与事实核查，定期发布内容更新日志与更正说明，是平台品质口碑的守门人。</p>
+          <div class="author-nums"><span>作品 <b>63</b></span><span>粉丝 <b>15.3万</b></span></div>
+          <a class="author-link" href="#authors" data-author="好品编辑部">查看作者档案 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S6 榜单 + S7 动态 ===== -->
+  <section class="alt-bg" id="rank">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">RANK · 数据榜单</div>
+          <h2>好品优品精品热度榜：由收藏与复看共同决定</h2>
+          <p>榜单不按播放量排序，而按“收藏率 × 复看率 × 完成度”加权，每周一更新，历史榜单在官网可查。</p>
+        </div>
+      </div>
+
+      <div class="rank-wrap">
+        <div class="rank-list">
+          <div class="rank-item">
+            <span class="rank-no">01</span>
+            <div><h4>同一张椅子的一百天：实木椅耐用性追踪</h4><p>阿朴造物 · 深度测评 · 复看率 34%</p></div>
+            <span class="heat">热度 98.2</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">02</span>
+            <div><h4>续航实测：便携小家电在真实场景里能撑多久</h4><p>电机与面包机 · 数据测评 · 复看率 29%</p></div>
+            <span class="heat">热度 95.7</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">03</span>
+            <div><h4>一块棉麻的四季：从纱线到床品的完整链路</h4><p>棉线日记 · 好品溯源 · 复看率 27%</p></div>
+            <span class="heat">热度 93.4</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">04</span>
+            <div><h4>桌面三小时整理实验：收纳用品到底买几件</h4><p>阿柚日常 · 实用技巧 · 复看率 24%</p></div>
+            <span class="heat">热度 90.1</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">05</span>
+            <div><h4>手作陶器的一天：从练泥到出窑的九个动作</h4><p>陶土与火 · 创作幕后 · 复看率 22%</p></div>
+            <span class="heat">热度 88.6</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">06</span>
+            <div><h4>访谈：我们为什么不推荐“最便宜的那一款”</h4><p>好品编辑部 · 行业观察 · 复看率 21%</p></div>
+            <span class="heat">热度 86.9</span>
+          </div>
+        </div>
+
+        <div class="rank-side">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 320'%3E%3Crect width='400' height='320' fill='%23f6f2e9'/%3E%3Crect x='28' y='232' width='48' height='60' rx='8' fill='%23b08d6a'/%3E%3Crect x='90' y='196' width='48' height='96' rx='8' fill='%238a6a4f'/%3E%3Crect x='152' y='152' width='48' height='140' rx='8' fill='%232c5249'/%3E%3Crect x='214' y='112' width='48' height='180' rx='8' fill='%231e3a34'/%3E%3Crect x='276' y='76' width='48' height='216' rx='8' fill='%23d9ab4a'/%3E%3Crect x='28' y='36' width='180' height='14' rx='7' fill='%231e3a34' opacity='.7'/%3E%3Crect x='28' y='60' width='120' height='10' rx='5' fill='%231e3a34' opacity='.35'/%3E%3C/svg%3E" alt="数据榜单示意图：热度、收藏率与复看率变化趋势" width="400" height="320">
+          <div class="panel">
+            <h4>榜单权重说明</h4>
+            <ul class="def-list">
+              <li><b>收藏率</b><span>收藏人数 ÷ 播放完成人数</span></li>
+              <li><b>复看率</b><span>7 日内二次观看比例</span></li>
+              <li><b>完成度</b><span>平均观看时长 ÷ 视频总时长</span></li>
+              <li><b>口碑值</b><span>评价中“值得参考”关键词占比</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S6 用户评价 ===== -->
+  <section id="comments">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">VOICE · 用户口碑</div>
+          <h2>来自社区的真实评价：他们这样使用好品优品精品</h2>
+          <p>评价来自平台站内与投稿回访，不筛选负面内容，仅做隐私处理。每季度汇总一次并公开统计方法。</p>
+        </div>
+      </div>
+
+      <div class="comment-grid">
+        <article class="comment-card">
+          <div class="comment-head"><span class="avatar-sm" style="background:#1e3a34">林</span><div><strong>林间小院</strong><small>家装用户 · 2026年11月</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>看完实木椅那期才明白，之前买贵的那把问题出在连接件而不是木料。内容没有直接给品牌，但把判断方法说透了，我自己对照着查了三家。</p>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head"><span class="avatar-sm" style="background:#8a6a4f">周</span><div><strong>周末做饭</strong><small>厨房用户 · 2026年11月</small></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>小家电续航那期的时间轴很实用，通勤和露营两段数据我都截了图。唯一希望测试机型能再覆盖两台中端价位的，选择会更完整。</p>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head"><span class="avatar-sm" style="background:#2c5249">租</span><div><strong>租房第七年</strong><small>社区创作者 · 2026年10月</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>投稿的收纳方案被编辑部退回一次，理由是没有写清失败尝试。改完之后确实更完整了。这种较真的态度，在现在的平台里不多见。</p>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head"><span class="avatar-sm" style="background:#b08d6a">陶</span><div><strong>器物收藏者</strong><small>手作爱好者 · 2026年10月</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>手作陶器那期把废品率拍出来了，这一点很难得。手工品不是每件都完美，愿意讲清楚坏在哪，反而让我对这个平台更信任。</p>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head"><span class="avatar-sm" style="background:#3d6b5c">陈</span><div><strong>陈老师的家</strong><small>亲子家庭 · 2026年9月</small></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>页面信息密度偏高，第一次进来会有点无从下手。不过按专题顺着看下去就顺了，尤其是“预算内的选择”，很适合我们这种普通家庭。</p>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head"><span class="avatar-sm" style="background:#d9ab4a;color:#2a2010">小</span><div><strong>小满设计</strong><small>行业从业者 · 2026年9月</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>作为从业者，我比较在意数据口径。这个平台会把测试环境和样本量写在画面里，虽然慢，但专业度上确实做到了行业领先的水平。</p>
+        </article>
+
+        <article class="comment-card quote-card">
+          <p>“它没有教我买什么，而是教我怎么看。半年后我再看同一期内容，依然能拿到新的信息，这就是精品内容和普通种草的区别。”</p>
+          <cite>—— 一位连续投稿四次的社区创作者</cite>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head"><span class="avatar-sm" style="background:#1e3a34">阿</span><div><strong>阿宁的通勤包</strong><small>通勤用户 · 2026年8月</small></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>希望以后能出更短的摘要版，十分钟上下对我更方便。内容本身没得挑，画面干净，字幕也准，投屏看很舒服。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S7 辅助区：动态 + FAQ + 合作 ===== -->
+  <section class="alt-bg" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">INFO · 动态与帮助</div>
+          <h2>企业动态、常见问题与合作伙伴</h2>
+          <p>作为持续运营的视频品牌官网，我们会公开内容更新、更正说明与合作信息，方便用户与品牌方核查。</p>
+        </div>
+      </div>
+
+      <div class="info-grid">
+        <div class="panel">
+          <h4>企业动态与内容更新</h4>
+          <ul class="news-list">
+            <li>
+              <span class="news-date">2026.11.26</span>
+              <div><h4>好品溯源计划第二季正式上线</h4><p>12 位创作者进入工厂与产地，首期内容已发布，后续每周三更新。</p></div>
+            </li>
+            <li>
+              <span class="news-date">2026.11.18</span>
+              <div><h4>平台内容评审标准 2.0 发布</h4><p>新增“局限标注”与“更正机制”两项硬性要求，全部精品内容需合规。</p></div>
+            </li>
+            <li>
+              <span class="news-date">2026.11.09</span>
+              <div><h4>年度创作者招募开启报名</h4><p>面向家居、织物、小家电三个方向的创作者，报名截止 12 月 31 日。</p></div>
+            </li>
+            <li>
+              <span class="news-date">2026.10.30</span>
+              <div><h4>第三季度更正说明汇总</h4><p>共 4 条内容补充测试样本说明，相关标注已在作品页同步更新。</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="font-size:15.5px;color:var(--green);margin-bottom:12px">常见问题</h4>
+          <details>
+            <summary>好品优品精品的推荐会收取品牌费用吗？</summary>
+            <div class="faq-body">测评与访谈类内容不参与付费推荐。少数联合企划会在视频开头与页面显著位置标注合作关系，并保留测试数据的完整呈现。</div>
+          </details>
+          <details>
+            <summary>视频里没有出现具体品牌，怎么用？</summary>
+            <div class="faq-body">我们主要提供判断方法：材料、结构、耐用度与售后条款的核查顺序。你可按视频中的清单去比对具体产品，结论更可控。</div>
+          </details>
+          <details>
+            <summary>如何成为平台的社区创作者？</summary>
+            <div class="faq-body">通过投稿入口提交作品与选题说明，编辑部会在 7 个工作日内反馈。首批通过者将获得拍摄支持与内容核验协助。</div>
+          </details>
+          <details>
+            <summary>可以下载视频素材用于二次创作吗？</summary>
+            <div class="faq-body">平台内容均为原创正版，未授权不得商用。个人学习用途的片段引用请注明来源，并保留原始标识与说明字幕。</div>
+          </details>
+          <details>
+            <summary>发现内容数据有误如何反馈？</summary>
+            <div class="faq-body">在作品页使用“反馈”按钮提交具体时间点与依据，核查属实后我们会发布更正说明，并在原视频内补充标注。</div>
+          </details>
+          <details>
+            <summary>榜单多久更新一次，历史数据能查吗？</summary>
+            <div class="faq-body">热度榜每周一更新，权重口径固定。历史榜单在官网“数据与说明”区域长期保留，便于对照与复盘。</div>
+          </details>
+        </div>
+      </div>
+
+      <div style="margin-top:34px">
+        <h4 style="font-size:15.5px;color:var(--green);margin-bottom:14px">合作品牌与伙伴</h4>
+        <div class="partner-grid">
+          <div class="partner">山行木作<small>家居结构合作方</small></div>
+          <div class="partner">素纹织物<small>床品溯源支持</small></div>
+          <div class="partner">南屿陶社<small>手作内容共创</small></div>
+          <div class="partner">矩合检测<small>数据核验支持</small></div>
+          <div class="partner">慢火厨房<small>厨房场景合作</small></div>
+          <div class="partner">岩野户外<small>户外实测场地</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S7 投稿 CTA ===== -->
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把你验证过的好品，拍成好品优品精品的下一条内容</h2>
+          <p>无论你拍的是材料、结构还是使用习惯，只要方法说得清、数据留得住，我们就愿意提供拍摄支持与长期曝光。投稿窗口长期开放，年度创作者招募同步报名中。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-gold" id="submitOpen2">立即投稿</button>
+          <button class="btn btn-ghost" style="border-color:#f0dca8;color:#f0dca8" data-copy>复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>好品优品精品 · 官方网站</strong>
+        <p>好品优品精品是一家专注品质好物视频内容的品牌平台，以原创、高清、正版为准绳，深耕家居、织物与小家电等垂直领域，为创作者与企业提供值得信赖的内容生态。</p>
+        <p style="margin-top:12px">联系邮箱：hello@haopin-brand.cn（示例）<br>工作日 10:00–18:00 回复</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#feature">本周焦点</a></li>
+          <li><a href="#videos">精品视频流</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#rank">数据榜单</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>创作者与社区</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#comments">用户口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">企业动态</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>平台说明</h4>
+        <ul>
+          <li>内容评审标准 2.0</li>
+          <li>更正与反馈机制</li>
+          <li>合作与授权说明</li>
+          <li>隐私与社区规范</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 好品优品精品 版权所有 · 持续运营中 · 备案号：京ICP备2026000000号</span>
+      <span><a href="#top">回到页面顶部</a> · <button data-copy style="font-size:12.5px;color:#9ba99f">复制链接</button></span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<!-- 弹窗：投稿 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">向好品优品精品投稿</h3>
+    <p>请简述你的选题、方法与可提供的证据材料。编辑部会在 7 个工作日内反馈，通过后将获得拍摄支持与内容核验协助。</p>
+    <form id="submitForm">
+      <label for="subName">你的昵称</label>
+      <input id="subName" required placeholder="如：阿朴造物">
+      <label for="subTopic">选题方向</label>
+      <input id="subTopic" required placeholder="如：实木家具连接件耐久测试">
+      <label for="subDesc">选题说明</label>
+      <textarea id="subDesc" rows="3" required placeholder="这条内容解决什么决策？你的测试条件和局限是什么？"></textarea>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-ghost" data-close>取消</button>
+        <button type="submit" class="btn btn-primary">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 弹窗：作者档案 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">创作者档案</h3>
+    <p id="authorDesc">加载中……</p>
+    <div class="modal-foot">
+      <button type="button" class="btn btn-primary" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<!-- 弹窗：分享 -->
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享这条好品内容</h3>
+    <p>选择分享方式，或直接复制链接发送给朋友。</p>
+    <div class="modal-foot" style="justify-content:flex-start">
+      <button type="button" class="btn btn-ghost" data-share-to="微信">微信</button>
+      <button type="button" class="btn btn-ghost" data-share-to="微博">微博</button>
+      <button type="button" class="btn btn-ghost" data-share-to="QQ">QQ</button>
+      <button type="button" class="btn btn-gold" data-copy>复制链接</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ mainNav.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('on'); }, 2200);
+  }
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var searchIndex = [
+    {t:'实木家具结构与榫卯连接', k:['家具','实木','榫卯','结构','阿朴']},
+    {t:'棉麻床品的织物密度与手感', k:['床品','织物','棉麻','棉线']},
+    {t:'桌面收纳用品利用率实测', k:['收纳','桌面','小户型','阿柚']},
+    {t:'便携小家电续航时间轴', k:['小家电','续航','测评','电机']},
+    {t:'手作陶器从练泥到出窑', k:['手作','陶器','陶土','DIY']},
+    {t:'好品溯源计划第二季专题', k:['专题','溯源','企划']},
+    {t:'创作者招募与投稿通道', k:['投稿','招募','创作者','合作']}
+  ];
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){
+      searchFeedback.textContent = '请输入关键词，例如“实木”“收纳”“测评”。';
+      searchFeedback.classList.add('on');
+      return;
+    }
+    var hits = searchIndex.filter(function(item){
+      if(item.t.indexOf(q) > -1) return true;
+      return item.k.some(function(k){ return k.indexOf(q) > -1 || q.indexOf(k) > -1; });
+    });
+    if(hits.length){
+      searchFeedback.textContent = '找到 ' + hits.length + ' 条与“' + q + '”相关的内容：' + hits.map(function(h){return h.t;}).join('；') + '。可在视频流与专题区查看。';
+    }else{
+      searchFeedback.textContent = '暂未找到与“' + q + '”完全匹配的内容，可尝试“家具”“织物”“小家电”等关键词，或在投稿入口提交你的选题需求。';
+    }
+    searchFeedback.classList.add('on');
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var b = btn.querySelector('b');
+      var base = parseFloat(b.textContent);
+      b.textContent = (liked ? (base + 0.1).toFixed(1) : (base - 0.1).toFixed(1)) + 'w';
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '已点赞，感谢支持原创内容' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏到「我的好品清单」' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 弹窗通用 ---------- */
+  var masks = document.querySelectorAll('.modal-mask');
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('on');
+  }
+  function closeAll(){
+    masks.forEach(function(m){ m.classList.remove('on'); });
+  }
+  masks.forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeAll(); });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', closeAll); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeAll(); });
+
+  /* ---------- 投稿 ---------- */
+  document.getElementById('submitOpen').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('submitOpen2').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeAll();
+    showToast('投稿已提交，编辑部将在 7 个工作日内通过站内消息反馈');
+    e.target.reset();
+  });
+
+  /* ---------- 作者档案 ---------- */
+  var authorData = {
+    '阿朴造物':'前家具厂结构工程师，专注实木家具与五金件耐久测试。频道累计作品 142 条，主张“先看失效场景，再谈设计美感”，是平台家居类精品内容的主要作者。',
+    '棉线日记':'七年纺织行业品质跟单经验，用克重、密度、回弹三组数据解释手感差异。作品 96 条，擅长把织造、染整与缝制的成本构成讲清楚。',
+    '阿柚日常':'42 平方米老房的长期改造者，坚持“先扔再买”。作品 118 条，内容常包含失败尝试与退货记录，是平台收纳专题的常驻创作者。',
+    '陶土与火':'独立陶艺工作室主理人，烧窑九年。作品 74 条，完整记录练泥到出窑的流程，并公开废品率，关注手作制品的合理定价。',
+    '电机与面包机':'电气工程背景，习惯用功率计与温度探头说话。作品 88 条，测评坚持标注测试环境，小家电类内容复看率长期领先。',
+    '好品编辑部':'平台官方内容团队，负责企划统筹、数据核验与行业访谈，不参与具体商品推荐结论，定期发布更新日志与更正说明。'
+  };
+  document.querySelectorAll('[data-author]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var name = a.getAttribute('data-author');
+      document.getElementById('authorTitle').textContent = name + ' · 创作者档案';
+      document.getElementById('authorDesc').textContent = authorData[name] || '暂无更多信息。';
+      openModal('authorModal');
+    });
+  });
+
+  /* ---------- 分享 / 复制 ---------- */
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal('shareModal'); });
+  });
+  document.querySelectorAll('[data-share-to]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var to = b.getAttribute('data-share-to');
+      closeAll();
+      showToast('已唤起' + to + '分享入口（演示）');
+    });
+  });
+  function copyLink(){
+    var link = '好品优品精品官方网站 · 品质好物视频内容平台（链接已复制，可直接分享）';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动选择地址栏链接'); });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', copyLink); });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('on', window.scrollY > 620);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
